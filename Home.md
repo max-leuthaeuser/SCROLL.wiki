@@ -8,3 +8,6 @@ Currently, only a handful, mostly unusable (e.g. because they are not providing 
 
 ### Technical Information
 Internally the following two technical aspects are the most considerable ones. First, making use of the _Dynamic Trait_. All calls to role functions (i.e. functions that are not natively available on the player object) are translated by the compiler using certain [rules](http://www.scala-lang.org/api/current/#scala.Dynamic). These are adjustable resulting in customizable, dynamic role dispatch. Second, applying _implicit conversions_. Scala’s implicit classes allow for packing in player and role objects to compound dynamic types. All important role features are exposed this way, e.g. adding, removing and transferring roles or accessing role functions and attributes.
+
+### Developing Role-based Application with SCROLL
+Implementing role-based applications with SCROLL requires knowledge about how to translate role-specific features into actual code. [[This|Role-Features-and-their-Implementation-with-SCROLL]] page may help.
