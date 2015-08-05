@@ -1,4 +1,5 @@
 ### Title
+Objects may play different roles simultaneously
 
 ### Description
 

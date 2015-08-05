@@ -1,4 +1,5 @@
 ### Title
+An object and its roles share identity
 
 ### Description
 

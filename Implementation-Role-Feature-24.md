@@ -1,4 +1,5 @@
 ### Title
+Compartments can contain other compartments
 
 ### Description
 

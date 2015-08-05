@@ -1,4 +1,5 @@
 ### Title
+Unrelated objects can play the same role
 
 ### Description
 
