@@ -2,7 +2,6 @@
 
 Here is a list of role features, that were collected in our [literature survey](http://link.springer.com/chapter/10.1007/978-3-319-11245-9_8). The linked pages describe their corresponding implementation with SCROLL if applicable.
 
-### Steimanns Role Features
 1. [[Roles have properties and behaviors|Implementation-Role-Feature-1]]
 2. [[Roles depend on relationships|Implementation-Role-Feature-2]]
 3. [[Objects may play different roles simultaneously|Implementation-Role-Feature-3]]
@@ -18,8 +17,6 @@ Here is a list of role features, that were collected in our [literature survey](
 13. [[Different roles may share structure and behavior|Implementation-Role-Feature-13]]
 14. [[An object and its roles share identity|Implementation-Role-Feature-14]]
 15. [[An object and its roles have different identities|Implementation-Role-Feature-15]]
-
-### Additional Role-Features
 16. [[Relationships between Roles can be constrained|Implementation-Role-Feature-16]]
 17. [[There may be constraints between relationships|Implementation-Role-Feature-17]]
 18. [[Roles can be grouped and constrained together|Implementation-Role-Feature-18]]
