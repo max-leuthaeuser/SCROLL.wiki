@@ -12,7 +12,7 @@ Here is a list of role features, that were collected in our [literature survey](
 8. [[Roles can play roles|Implementation-Role-Feature-8]]
 9. [[Roles can be transferred between objects|Implementation-Role-Feature-9]]
 10. [[The state of an object can be role-specific|Implementation-Role-Feature-10]]
-11. [[Implementation-Role-Feature-s of an object can be role-specific|Implementation-Role-Feature-11]]
+11. [[Features of an object can be role-specific|Implementation-Role-Feature-11]]
 12. [[Roles restrict access|Implementation-Role-Feature-12]]
 13. [[Different roles may share structure and behavior|Implementation-Role-Feature-13]]
 14. [[An object and its roles share identity|Implementation-Role-Feature-14]]
