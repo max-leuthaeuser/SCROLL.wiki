@@ -14,7 +14,7 @@ someCoreA play someRole
 someCoreA transfer someRole to someCoreB
 ```
 
-(From: [MinimalRoleSpec.scala](https://github.com/max-leuthaeuser/SCROLL/blob/master/src/test/scala/MinimalRoleSpec.scala#L35))
+(From: [MinimalRoleSpec.scala](https://github.com/max-leuthaeuser/SCROLL/blob/master/tests/src/test/scala/MinimalRoleSpec.scala#L35))
 
 ### Additional hints
 None.
