@@ -5,7 +5,7 @@ Objects may play different roles simultaneously
 Because a role is a type (and implemented as classes in SCROLL) it amounts to the multiple classification of objects.
 
 ### Implementation
-Consider e.g. the [robot example](https://github.com/max-leuthaeuser/SCROLL/blob/master/src/main/scala/scroll/examples/RobotExample.scala):
+Consider e.g. the [robot example](https://github.com/max-leuthaeuser/SCROLL/blob/master/examples/src/main/scala/scroll/examples/RobotExample.scala):
 
 ```scala
 val myRobot = Robot("Pete") play ServiceRole() play NavigationRole() play ObservingEnvironmentRole() play DriveableRole()
