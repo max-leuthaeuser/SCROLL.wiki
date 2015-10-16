@@ -5,7 +5,7 @@ Roles can play roles
 Consider the example where an employee (role of a person) can be a project leader, which is a role of the employee and now indirectly of the person itself.
 
 ### Implementation
-Consider [another banking example](https://github.com/max-leuthaeuser/SCROLL/blob/master/src/main/scala/scroll/examples/AnotherBankExample.scala#L69):
+Consider [another banking example](https://github.com/max-leuthaeuser/SCROLL/blob/master/examples/src/main/scala/scroll/examples/AnotherBankExample.scala#L69):
 
 ```scala
 val accForStan = new Account(10.0)
