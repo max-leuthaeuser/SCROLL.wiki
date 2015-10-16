@@ -9,7 +9,7 @@ Hence SCROLL (and many other implementations out there) implements them as simpl
 Any class can be used as a role in SCROLL.
 Simply attach variables and methods/functions to implement this feature.
 
-See e.g. the role of a customer in the [banking example](https://github.com/max-leuthaeuser/SCROLL/blob/master/src/main/scala/scroll/examples/BankExample.scala):
+See e.g. the role of a customer in the [banking example](https://github.com/max-leuthaeuser/SCROLL/blob/master/examples/src/main/scala/scroll/examples/BankExample.scala):
 
 ```scala
 @Role class Customer() {
