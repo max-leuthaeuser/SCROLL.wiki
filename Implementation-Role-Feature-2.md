@@ -25,7 +25,7 @@ new SomeCompartment {
   // ...
 }
 ```
-(From: [RelationshipSpec.scala](https://github.com/max-leuthaeuser/SCROLL/blob/master/tests/src/test/scala/RelationshipTest.scala))
+(From: [RelationshipTest.scala](https://github.com/max-leuthaeuser/SCROLL/blob/master/tests/src/test/scala/scroll/tests/RelationshipTest.scala))
 
 ### Additional hints
 Different types of multiplicities are supported.
