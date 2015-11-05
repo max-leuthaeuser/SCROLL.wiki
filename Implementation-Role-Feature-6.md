@@ -10,4 +10,4 @@ as plain Scala code between [[role acquiring and removal|Implementation-Role-Fea
 
 ### Additional hints
 SCROLL supports defining your own sequences of role acquisition and removal through the usage of [finite state machines](http://doc.akka.io/docs/akka/snapshot/scala/fsm.html).
-Have a look at the [RolePlayingAutomaton](https://github.com/max-leuthaeuser/SCROLL/blob/master/core/src/main/scala/scroll/internal/rpa/RolePlayingAutomaton.scala) and the corresponding [RolePlayingAutomatonTest](https://github.com/max-leuthaeuser/SCROLL/blob/master/tests/src/test/scala/RolePlayingAutomatonTest.scala).
+Have a look at the [RolePlayingAutomaton](https://github.com/max-leuthaeuser/SCROLL/blob/master/core/src/main/scala/scroll/internal/rpa/RolePlayingAutomaton.scala) and the corresponding [RolePlayingAutomatonTest](https://github.com/max-leuthaeuser/SCROLL/blob/master/tests/src/test/scala/scroll/tests/RolePlayingAutomatonTest.scala).
