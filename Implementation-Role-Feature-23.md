@@ -16,7 +16,7 @@ new ACompartment {
   this play new ARole
 }
 ```
-(From: [MinimalRoleSpec.scala](https://github.com/max-leuthaeuser/SCROLL/blob/master/tests/src/test/scala/MinimalRoleSpec.scala#L414))
+(From: [RoleFeaturesTest.scala](https://github.com/max-leuthaeuser/SCROLL/blob/master/tests/src/test/scala/scroll/tests/RoleFeaturesTest.scala#L416))
 
 ### Additional hints
 None.
