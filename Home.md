@@ -1,5 +1,3 @@
-[[HOME|Home]]
-
 ## Welcome to the *SCROLL* wiki!
 This place is the central source of information for users and developers of *SCROLL*.
 
