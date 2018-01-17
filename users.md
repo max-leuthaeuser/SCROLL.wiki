@@ -1,0 +1,2 @@
+## Developing Role-based Application with *SCROLL*
+Implementing role-based applications with *SCROLL* requires knowledge about how to translate role-specific features into actual code. [[This|Role-Features-and-their-Implementation-with-SCROLL]] page may help.
