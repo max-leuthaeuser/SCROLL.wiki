@@ -5,5 +5,5 @@ This section provides detailed information about *SCROLL*, its structure and the
 Under [[Architecture]], a more detailed explanation of *SCROLL*'s architecture can be found.
 
 ## Setup Guide ##
-Setting up your preferred IDE for the development of *SCROLL* is quite easy, although there are some points you have to take care of. Our [[Installation-Information]] page will help you to get everything right.
+Setting up your preferred IDE for the development of *SCROLL* is quite easy, although there are some points you have to take care of. Our [[Setup-Guide]] will help you to get everything right.
 
