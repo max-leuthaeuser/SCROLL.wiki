@@ -1,14 +1,22 @@
-## Java JDK
-* Muss auf rechner installiert seint (SCROLL funktioniert für 1.8 und 1.9)
-* aktuell ist die build.sbt von SCROLL für Java 1.8 definiert
+## Prerequisites ##
 
-## SBT
-* Simple Build Tool für Scala
-* Ähnlich zu Maven und Gradle
-* Muss vorher installiert werden (ab Version 1.*) auch mit Java 1.9 kompatible
-* Version 0.13.* nur mit Java 1.8
-* project/build.properties enthält die sbt version (löschen und neu erstellen fall update auf Java 1.9)
-* Konsolenbefehle beachten und sbtEclipse Plugin welcher den Befehl eclipse in der sbt Konsole erlaubt
+* Java SE Development Kit 8 or 9
+* [SBT](https://www.scala-sbt.org/) (Scala Build Tool)
+  - Version 0.13.* only with Java 1.8
+  - from Version 1.* with Java 9
+  - SBT sets its version in ```project/build.properties```. Remove it if neccessary.
 
-### TODO: Besser aufschreiben aktuell nur kurz Info
-* Firewall muss das zulassen von sbt downloads erlaubt ^^
+## Add *SCROLL* as Dependency to your Project ##
+
+* Just add the dependency to your SBT config:
+
+    ```libraryDependencies ++= Seq("com.github.max-leuthaeuser" %% "scroll" % "1.3.3")```
+
+* Or to always use the latest version:
+
+    ```libraryDependencies ++= Seq("com.github.max-leuthaeuser" %% "scroll" % "latest.integration")```
+
+## Setup your favorite IDE ##
+
+* IntelliJ: use the built-in SBT importer.
+* Eclipse: use the [sbteclipse](https://github.com/typesafehub/sbteclipse) SBT plugin.
