@@ -1,3 +1,0 @@
-- [[Home|https://github.com/max-leuthaeuser/SCROLL/wiki]]
-- [[Implementing Role-Features|Role-Features-and-their-Implementation-with-SCROLL]]
-- [[Installation Information |Installation-Information]]
