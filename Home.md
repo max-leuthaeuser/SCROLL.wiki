@@ -64,4 +64,4 @@ new Bank {
 Currently, only a handful, mostly unusable (e.g., because they are not providing a running compiler or have been abandoned by the developer) role-based programming languages exists. The field of research is highly fragmented, due to the fact that every research area relies on a different set of role-related features. Therefore, it is necessary to establish a basic role concept at runtime and build an appropriate tooling around it to make it more useful for developers. A prototypic Scala implementation for roles (*SCROLL* - SCala ROLes Language) was developed as library approach, enabling the user to specify roles and context dependent behavior.
 
 ## License
-The *FRaMED* project is licensed under the __GNU Lesser General Public License v3.0__.
+*SCROLL* is licensed under the __GNU Lesser General Public License v3.0__.
