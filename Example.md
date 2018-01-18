@@ -42,6 +42,8 @@ object BankExample extends App {
 
   // Compartments and Roles
   class Bank extends Compartment {
+    RoleGroup("Accounts").containing[CheckingsAccount, SavingsAccount](1, 1)(0 To *)
+
     class Customer() {
       var accounts = List[Accountable]()
 
