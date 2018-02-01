@@ -3,6 +3,7 @@
 **[[Setup Guide]]
 **[[Architecture]]
 **[[Packages]]
+**[[Dependency Management]]
 *[[users|For Users]]
 **[[Installation-Information|Installation]]
 **[[Role-Features-and-their-Implementation-with-SCROLL|Role-Features and their Implementation with SCROLL]]
