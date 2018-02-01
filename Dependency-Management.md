@@ -26,3 +26,7 @@ val umlVersion = "3.1.0.v201006071150"
 "org.eclipse.uml2"  % "org.eclipse.uml2.uml"   % umlVersion
 "org.scalatest"     %% "scalatest"             % scalatestVersion    % "test"
 ```
+
+## Updating Dependencies ##
+
+[sbt-updates](https://github.com/rtimush/sbt-updates) might help.
