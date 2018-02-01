@@ -1,4 +1,4 @@
-## Frequently Asked Questions and common Pitfalls ##
+## Frequently Asked Questions and Common Pitfalls ##
 
 This site collects some typical problems and pitfalls users of *SCROLL* might encounter.
 
