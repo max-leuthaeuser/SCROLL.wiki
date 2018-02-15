@@ -7,6 +7,6 @@
 *[[users|For Users]]
 **[[Installation-Information|Installation]]
 **[[Role-Features-and-their-Implementation-with-SCROLL|Role-Features and their Implementation with SCROLL]]
-**[[Example]]
+**[[The Bank Example (Overview)]]
 **[[FAQ]]
 *[[Other SCROLL-related Projects]]
