@@ -2,11 +2,11 @@
 
 This page briefly introduces the bank example.
 
-## *[CROM](https://github.com/Eden-06/CROM)* Model ##
+### *[CROM](https://github.com/Eden-06/CROM)* Model ###
 
 [[img/bank.png]]
 
-## *SCROLL* Code ##
+### *SCROLL* Code ###
 
 This is the enhanced version of the [bank](https://github.com/max-leuthaeuser/SCROLL/blob/master/examples/src/main/scala/scroll/examples/BankExample.scala). We added *Relationships* and *Role-groups* as shown in the model above.
 
