@@ -4,46 +4,6 @@ This place is the central source of information for users and developers of *SCR
 ## Motivation
 Today's software systems always need to anticipate changing context. New business rules and functions should be implemented and adapted. The concept of role modeling and programming is frequently discussed for decades across many scientific areas. It allows the modeling and implementation of context dependent information w.r.t. dynamically changing context. Hence, future software infrastructures have the intrinsic need to introduce such a role concept. Until now the implementation with existing object oriented languages always requires the generation of a specific runtime environment and management code. The expressiveness of these languages is not able to cope with essential role-specific features, such as true delegation or binding roles dynamically. *SCROLL* presents how a relatively simple implementation with Scala based on its Dynamic trait allows to augment an object's type at runtime implementing dynamic (compound-) role types. It enables role-based implementations that lead to more reuse and better separation of concerns.
 
-```scala
-val stan = Person("Stan")
-val brian = Person("Brian")
-
-val accForStan = new Account(Currency(10.0, "USD"))
-val accForBrian = new Account(Currency(0, "USD"))
-
-implicit var dd: DispatchQuery = DispatchQuery.empty
-
-new Bank {
-  stan play new Customer
-  brian play new Customer
-  accForStan play new CheckingsAccount
-  accForBrian play new SavingsAccount
-
-  +stan addAccount accForStan
-  +brian addAccount accForBrian
-
-  info("### Before transaction ###")
-  info("Balance for Stan: " + accForStan.balance)
-  info("Balance for Brian: " + accForBrian.balance)
-
-  val transaction = new Transaction(Currency(10.0, "USD"))
-
-  accForStan play new transaction.Source
-  accForBrian play new transaction.Target
-
-  transaction partOf this
-  transaction play new TransactionRole execute()
-
-  info("### After transaction ###")
-  info("Balance for Stan: " + accForStan.balance)
-  info("Balance for Brian: " + accForBrian.balance)
-  info("Brian is playing the Customer role? " + (+brian).isPlaying[Customer])
-
-  +stan listBalances()
-  +brian listBalances()
-}
-```
-
 ## Overview
 <table align="center">
   <thead><tr>
