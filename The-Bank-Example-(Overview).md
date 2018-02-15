@@ -1,4 +1,4 @@
-## The *Bank* Example ##
+## The *Bank* Example (Overview)##
 
 This page briefly introduces the bank example.
 
