@@ -93,7 +93,7 @@ new Transaction(10) {
 
 You may check your role-binding statements like this:
 
-```
+```scala
 val aAccount = new Account(10)
 
 new Transaction(10) {
