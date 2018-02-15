@@ -10,7 +10,7 @@
 
 * Just add the dependency to your SBT config:
 
-    ```libraryDependencies ++= Seq("com.github.max-leuthaeuser" %% "scroll" % "1.3.3")```
+    ```libraryDependencies ++= Seq("com.github.max-leuthaeuser" %% "scroll" % "1.5")```
 
 * Or to always use the latest version:
 
