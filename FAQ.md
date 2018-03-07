@@ -2,7 +2,7 @@
 
 This site collects some typical problems and pitfalls users of *SCROLL* might encounter.
 
-### *SCROLL* never finds the correct Player / Role instance! ###
+### *SCROLL* never finds the correct player / role instance! ###
 
 *SCROLL* uses a custom ```equal``` and ```hashCode``` implementation for role-playing objects (see [here](https://github.com/max-leuthaeuser/SCROLL/blob/master/core/src/main/scala/scroll/internal/Compartment.scala#L354)). If you are using Scala case classes make sure you understood their identity / comparison mechanism (see the [official documentation](https://docs.scala-lang.org/tour/case-classes.html)).
 
