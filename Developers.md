@@ -11,3 +11,6 @@ Internally the following two technical aspects are the most considerable ones. F
 ## Setup Guide ##
 Setting up your preferred IDE for the development of *SCROLL* is quite easy, although there are some points you have to take care of. Our [[Setup-Guide]] will help you to get everything right.
 
+## Contribution Guide ##
+Please do *Pull Requests* only and ask for a review!
+
