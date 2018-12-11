@@ -55,10 +55,6 @@ val testDependencies = Seq(
 
    This SAT Solver is used to check Role-Group constraints (see [RoleGroups.scala](https://github.com/max-leuthaeuser/SCROLL/blob/master/core/src/main/scala/scroll/internal/support/RoleGroups.scala)).
 
- - ```"org.slf4j"           % "slf4j-simple"           % v.slf4jVersion```
-
-   Used for simple logging (see [Log.scala](https://github.com/max-leuthaeuser/SCROLL/blob/master/core/src/main/scala/scroll/internal/util/Log.scala)).
-
  - ```"org.scala-lang"      % "scala-reflect"          % scalaVersion.value```
 
    Used for all the reflection magic to find role methods / fields (see e.g., [ReflectiveHelper.scala](https://github.com/max-leuthaeuser/SCROLL/blob/master/core/src/main/scala/scroll/internal/util/ReflectiveHelper.scala)).
