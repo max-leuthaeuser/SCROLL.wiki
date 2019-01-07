@@ -8,13 +8,9 @@
 
 ## Add *SCROLL* as Dependency to your Project ##
 
-* Just add the dependency to your SBT config:
+* Just add the dependency to your SBT config, e.g.,:
 
-    ```libraryDependencies ++= Seq("com.github.max-leuthaeuser" %% "scroll" % "1.5")```
-
-* Or to always use the latest version:
-
-    ```libraryDependencies ++= Seq("com.github.max-leuthaeuser" %% "scroll" % "latest.integration")```
+    ```libraryDependencies ++= Seq("com.github.max-leuthaeuser" %% "scroll" % "1.8")```
 
 ## Setup your favorite IDE ##
 
