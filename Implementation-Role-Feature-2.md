@@ -29,4 +29,4 @@ new SomeCompartment {
 
 ### Additional hints
 Different types of multiplicities are supported.
-See [Relationships.scala](https://github.com/max-leuthaeuser/SCROLL/blob/master/core/src/main/scala/scroll/internal/support/Relationships.scala) or more practical in the [SEATS](https://github.com/max-leuthaeuser/SCROLL/blob/master/benchmarks/src/test/scala/scroll/benchmarks/models/SEATS.scala)-Example.
+See [Relationships.scala](https://github.com/max-leuthaeuser/SCROLL/blob/master/core/src/main/scala/scroll/internal/support/Relationships.scala).
