@@ -19,7 +19,7 @@ someCoreA play someRole1
 someCoreA play someRole2
 ```
 
-(From: [RoleFeaturesTest.scala](https://github.com/max-leuthaeuser/SCROLL/blob/master/tests/src/test/scala/scroll/tests/RoleFeaturesTest.scala#L180))
+(E.g., [CompartmentRoleFeaturesTest.scala](https://github.com/max-leuthaeuser/SCROLL/blob/master/tests/src/test/scala/scroll/tests/parameterized/CompartmentRoleFeaturesTest.scala))
 
 ### Additional hints
 To distinguish between role instances of the same role type SCROLL uses their object identity (```equals```- and ```hashCode```-methods). So be careful when overriding/implementing them manually.

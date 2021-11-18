@@ -5,20 +5,28 @@ Roles can play roles
 Consider the example where an employee (role of a person) can be a project leader, which is a role of the employee and now indirectly of the person itself.
 
 ### Implementation
-Consider [another banking example](https://github.com/max-leuthaeuser/SCROLL/blob/master/examples/src/main/scala/scroll/examples/AnotherBankExample.scala#L69):
+Consider [the banking example](https://github.com/max-leuthaeuser/SCROLL/blob/master/examples/src/main/scala/scroll/examples/BankExample.scala):
 
 ```scala
-val accForStan = new Account(10.0)
+val stan  = Person("Stan")
+val brian = Person("Brian")
+
+val accForStan  = new Account(10)
 val accForBrian = new Account(0)
 
-val a1 = CheckingsAccount(5)
-val a2 = CheckingsAccount(10)
+val _ = new Bank {
+  val ca = new CheckingsAccount()
+  val sa = new SavingsAccount()
 
-accForStan play a1
-accForBrian play a2
+  roleGroups.checked {
+    accForStan play ca
+    accForBrian play sa
+  }
+  stan play new Customer()
+  brian play new Customer()
 
-a1 play Source()
-a2 play Target()
+  // ...
+}
 ```
 
 Both accounts (core objects/players) play the ```CheckingsAccount``` role, which itself plays the ```Source```/```Target``` role respectively.

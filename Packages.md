@@ -1,6 +1,6 @@
 ## [internal](https://github.com/max-leuthaeuser/SCROLL/tree/master/core/src/main/scala/scroll/internal) ##
 
-This package most notable provides the [Compartment](https://github.com/max-leuthaeuser/SCROLL/blob/master/core/src/main/scala/scroll/internal/Compartment.scala) trait for implementing an objectified collaboration with a limited number of participating roles and a fixed scope.
+This package most notable provides the [Compartment](https://github.com/max-leuthaeuser/SCROLL/blob/master/core/src/main/scala/scroll/internal/compartment/impl/Compartment.scala) trait for implementing an objectified collaboration with a limited number of participating roles and a fixed scope.
 
 ### [internal.ecore](https://github.com/max-leuthaeuser/SCROLL/tree/master/core/src/main/scala/scroll/internal/ecore) ###
 
@@ -24,8 +24,8 @@ This package most notable provides the [RolePlayingAutomaton](https://github.com
 
 ### [internal.support](https://github.com/max-leuthaeuser/SCROLL/tree/master/core/src/main/scala/scroll/internal/support) ###
 
-Package containing traits complementing the functionality of [Compartment](https://github.com/max-leuthaeuser/SCROLL/blob/master/core/src/main/scala/scroll/internal/Compartment.scala) with things like [Relationships](https://github.com/max-leuthaeuser/SCROLL/tree/master/core/src/main/scala/scroll/internal/support/Relationships.scala), [RoleConstraints](https://github.com/max-leuthaeuser/SCROLL/tree/master/core/src/main/scala/scroll/internal/support/RoleConstraints.scala) or [RoleRestrictions](https://github.com/max-leuthaeuser/SCROLL/tree/master/core/src/main/scala/scroll/internal/support/RoleRestrictions.scala).
+Package containing traits complementing the functionality of [Compartment](https://github.com/max-leuthaeuser/SCROLL/blob/master/core/src/main/scala/scroll/internal/compartment/impl/Compartment.scala) with things like [RelationshipsApi](https://github.com/max-leuthaeuser/SCROLL/blob/master/core/src/main/scala/scroll/internal/support/RelationshipsApi.scala), [RoleConstraintsApi](https://github.com/max-leuthaeuser/SCROLL/tree/master/core/src/main/scala/scroll/internal/support/RoleConstraintsApi.scala) or [RoleRestrictionsApi](https://github.com/max-leuthaeuser/SCROLL/tree/master/core/src/main/scala/scroll/internal/support/RoleRestrictionsApi.scala).
 
 ### [internal.util](https://github.com/max-leuthaeuser/SCROLL/tree/master/core/src/main/scala/scroll/internal/util) ###
 
-Package containing some useful utility classes for *SCROLL* like [logging](https://github.com/max-leuthaeuser/SCROLL/tree/master/core/src/main/scala/scroll/internal/util/Log.scala) and [reflection](https://github.com/max-leuthaeuser/SCROLL/tree/master/core/src/main/scala/scroll/internal/util/ReflectiveHelper.scala).
+Package containing some useful utility classes for *SCROLL* like [memoization](https://github.com/max-leuthaeuser/SCROLL/blob/master/core/src/main/scala/scroll/internal/util/Memoiser.scala) and [reflection](https://github.com/max-leuthaeuser/SCROLL/tree/master/core/src/main/scala/scroll/internal/util/ReflectiveHelper.scala).

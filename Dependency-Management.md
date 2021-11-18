@@ -1,59 +1,22 @@
 ## Current Dependencies and Versions ##
 
-### From: [Dependencies.scala](https://github.com/max-leuthaeuser/SCROLL/blob/master/project/Dependencies.scala) ###
+### Library Dependencies: [Dependencies.scala](https://github.com/max-leuthaeuser/SCROLL/blob/master/project/Dependencies.scala) ###
 
-```scala
-val scalaVersion = "2.12.8"
-val akkaVersion = "2.5.19"
-val shapelessVersion = "2.3.3"
-val scalatestVersion = "3.0.5"
-val chocoVersion = "4.0.9"
-val guavaVersion = "27.0.1-jre"
-val emfcommonVersion = "2.15.0"
-val emfecoreVersion = "2.15.0"
-val umlVersion = "3.1.0.v201006071150"
-```
-
-```scala
-val coreDependencies = Seq(
-  "com.google.guava" % "guava" % v.guavaVersion,
-  "com.typesafe.akka" %% "akka-actor" % v.akkaVersion,
-  "com.chuusai" %% "shapeless" % v.shapelessVersion,
-  "org.choco-solver" % "choco-solver" % v.chocoVersion,
-  "org.scala-lang" % "scala-reflect" % v.scalaVersion,
-  "org.eclipse.emf" % "org.eclipse.emf.common" % v.emfcommonVersion,
-  "org.eclipse.emf" % "org.eclipse.emf.ecore" % v.emfecoreVersion,
-  "org.eclipse.uml2" % "org.eclipse.uml2.uml" % v.umlVersion
-)
-
-val testDependencies = Seq(
-  "org.scalatest" %% "scalatest" % v.scalatestVersion % "test"
-)
-```
-
-### From [project/plugins.sbt](https://github.com/max-leuthaeuser/SCROLL/blob/master/project/plugins.sbt): ###
-
-```
-"pl.project13.scala"  % "sbt-jmh"                % "0.2.27"
-```
+### Project Dependencies [project/plugins.sbt](https://github.com/max-leuthaeuser/SCROLL/blob/master/project/plugins.sbt): ###
 
 ### Dependency Descriptions ###
   
  - ```"com.google.guava"    % "guava"                  % v.guavaVersion```
 
-   *SCROLL* uses Guava Graphs to store the role-playing relationships (see e.g., [ScalaRoleGraph.scala](https://github.com/max-leuthaeuser/SCROLL/blob/master/core/src/main/scala/scroll/internal/graph/ScalaRoleGraph.scala)).
+   *SCROLL* uses Guava Graphs to store the role-playing relationships (see e.g., [RoleGraph.scala](https://github.com/max-leuthaeuser/SCROLL/blob/master/core/src/main/scala/scroll/internal/graph/RoleGraph.scala)).
 
  - ```"com.typesafe.akka"   %% "akka-actor"            % v.akkaVersion```
 
    Akka Finite State Machines are used to implement Role-playing Automatons (see [RolePlayingAutomaton.scala](https://github.com/max-leuthaeuser/SCROLL/blob/master/core/src/main/scala/scroll/internal/rpa/RolePlayingAutomaton.scala)).
 
- - ```"com.chuusai"         %% "shapeless"             % v.shapelessVersion```
-
-   Shapeless is used for Union Types (see [UnionTypes.scala](https://github.com/max-leuthaeuser/SCROLL/blob/master/core/src/main/scala/scroll/internal/support/UnionTypes.scala)).
-
  - ```"org.choco-solver"    % "choco-solver"           % v.chocoVersion```
 
-   This SAT Solver is used to check Role-Group constraints (see [RoleGroups.scala](https://github.com/max-leuthaeuser/SCROLL/blob/master/core/src/main/scala/scroll/internal/support/RoleGroups.scala)).
+   This SAT Solver is used to check Role-Group constraints (see [RoleGroupsApi.scala](https://github.com/max-leuthaeuser/SCROLL/blob/master/core/src/main/scala/scroll/internal/support/RoleGroupsApi.scala)).
 
  - ```"org.scala-lang"      % "scala-reflect"          % scalaVersion.value```
 
