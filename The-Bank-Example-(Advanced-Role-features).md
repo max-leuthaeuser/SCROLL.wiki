@@ -42,16 +42,8 @@ new Transaction(10) {
 Executing this code results in:
 
 ```
-java.lang.RuntimeException: Constraint set for inner cardinality of role group 'Participants' violated!
-  at scroll.internal.support.RoleGroups.scroll$internal$support$RoleGroups$$eval(RoleGroups.scala:131)
-  at scroll.internal.support.RoleGroups.$anonfun$validateInnerCardinality$2(RoleGroups.scala:136)
-  at scala.collection.immutable.List.foreach(List.scala:389)
-  at scroll.internal.support.RoleGroups.validateInnerCardinality(RoleGroups.scala:136)
-  at scroll.internal.support.RoleGroups.validate(RoleGroups.scala:148)
-  at scroll.internal.support.RoleGroups.RoleGroupsChecked(RoleGroups.scala:35)
-  at scroll.internal.support.RoleGroups.RoleGroupsChecked$(RoleGroups.scala:33)
-  at Transaction.RoleGroupsChecked(<console>:17)
-  ... 52 elided
+scroll.internal.errors.SCROLLErrors$RoleGroupInnerCardinalityViolation:
+Constraint set for inner cardinality of role group 'Participants' violated!
 ```
 
 The following modification fixes the constraint violation like expected:
@@ -109,27 +101,8 @@ new Transaction(10) {
 Executing this code results in:
 
 ```
-java.lang.RuntimeException: Role prohibition constraint violation: 'Account@53a7646' plays role 'Transaction$Target', but it is not allowed to do so!
-  at scroll.internal.support.RoleConstraints.$anonfun$checkProhibitions$5(RoleConstraints.scala:57)
-  at scroll.internal.support.RoleConstraints.$anonfun$checkProhibitions$5$adapted(RoleConstraints.scala:56)
-  at scala.collection.immutable.Set$Set1.foreach(Set.scala:95)
-  at scroll.internal.support.RoleConstraints.checkProhibitions(RoleConstraints.scala:56)
-  at scroll.internal.support.RoleConstraints.validateConstraints(RoleConstraints.scala:126)
-  at scroll.internal.support.RoleConstraints.$anonfun$RoleConstraintsChecked$2(RoleConstraints.scala:113)
-  at scroll.internal.support.RoleConstraints.$anonfun$RoleConstraintsChecked$2$adapted(RoleConstraints.scala:113)
-  at scala.collection.immutable.List.foreach(List.scala:389)
-  at scala.collection.generic.TraversableForwarder.foreach(TraversableForwarder.scala:35)
-  at scala.collection.generic.TraversableForwarder.foreach$(TraversableForwarder.scala:35)
-  at scala.collection.mutable.ListBuffer.foreach(ListBuffer.scala:44)
-  at scroll.internal.support.RoleConstraints.$anonfun$RoleConstraintsChecked$1(RoleConstraints.scala:113)
-  at scroll.internal.support.RoleConstraints.$anonfun$RoleConstraintsChecked$1$adapted(RoleConstraints.scala:113)
-  at scala.collection.mutable.ResizableArray.foreach(ResizableArray.scala:59)
-  at scala.collection.mutable.ResizableArray.foreach$(ResizableArray.scala:52)
-  at scala.collection.mutable.ArrayBuffer.foreach(ArrayBuffer.scala:48)
-  at scroll.internal.support.RoleConstraints.RoleConstraintsChecked(RoleConstraints.scala:113)
-  at scroll.internal.support.RoleConstraints.RoleConstraintsChecked$(RoleConstraints.scala:111)
-  at Transaction.RoleConstraintsChecked(<console>:17)
-  ... 52 elided
+scroll.internal.errors.SCROLLErrors$RoleProhibitionConstraintViolation:
+Role prohibition constraint violation: 'Account@53a7646' plays role 'Transaction$Target', but it is not allowed to do so!
 ```
 
 The following modification fixes the constraint violation like expected:
@@ -220,9 +193,6 @@ Executing this would print:
 
 ```
 Left side: ArrayBuffer(Transaction$Source@54970d40)
-java.lang.AssertionError: assertion failed: With a concrete multiplicity for 'transfer' of '1' the resulting role set should have the same size!
-  at scala.Predef$.assert(Predef.scala:219)
-  at scroll.internal.support.Relationships$Relationship.checkMul(Relationships.scala:66)
-  at scroll.internal.support.Relationships$Relationship.right(Relationships.scala:91)
-  ... 52 elided
+scroll.internal.errors.SCROLLErrors$ConcreteRelationshipMultiplicityViolation:
+With a concrete multiplicity for 'transfer' of '1' the resulting role set should have the same size!
 ```

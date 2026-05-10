@@ -31,12 +31,12 @@ new Transaction {
     acc2 play target
   }
 
-  // this will throw a RuntimeException because the Target role is not played at all anymore
+  // this will throw a RoleGroupInnerCardinalityViolation because the Target role is not played at all anymore
   RoleGroupsChecked {
     acc2 drop target
   }
 
-  // this will throw a RuntimeException as well because the XOR restriction is violated
+  // this will throw a RoleGroupInnerCardinalityViolation as well because the XOR restriction is violated
   RoleGroupsChecked {
     acc1 play target
   }

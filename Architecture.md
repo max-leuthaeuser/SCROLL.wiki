@@ -8,11 +8,11 @@
 
 ### Usage Layer ###
 
-This is the end-user layer, tailored for the instantiation and use of objects with their roles as dynamic extensions forming evolving objects. Role objects, as well as their enclosing compartments, may be instantiated from standard Scala classes, case classes, or traits.
+This is the end-user layer, tailored for the instantiation and use of objects with their roles as dynamic extensions forming evolving objects. Role objects, as well as their enclosing compartments, may be instantiated from standard Scala classes, case classes, or traits. For application code, this layer is exposed through the public `scroll` facade (`scroll.Compartment`, `scroll.MultiCompartment`, `scroll.DispatchQuery`, `scroll.Many`, ...).
 
 ### Configuration Layer ###
 
-All role-specific features are aggregated into the *Compartment* trait and its utility traits (e.g., *DispatchQuery*, *RoleConstraints*, or *RoleGroups*). They implement the full interface of *SCROLL* and are configurable at runtime through concrete instances. Altering their default behavior is viable via subclassing. This layer is targeted to both end-users and library developers.
+All role-specific features are aggregated into the *Compartment* trait and its utility traits (e.g., *DispatchQuery*, *RoleConstraints*, or *RoleGroups*). They implement the full interface of *SCROLL* and are configurable at runtime through concrete instances. Altering their default behavior is viable via subclassing. This layer is targeted to both end-users and library developers, but user code should normally access it through the public facade instead of importing `scroll.internal.*` directly.
 
 ### MOP Layer ###
 

@@ -1,6 +1,17 @@
+## [scroll](https://github.com/max-leuthaeuser/SCROLL/tree/master/core/src/main/scala/scroll) ##
+
+This is the public entry point for applications using *SCROLL*. It provides the public aliases and helpers for
+[Compartment](https://github.com/max-leuthaeuser/SCROLL/blob/master/core/src/main/scala/scroll/package.scala),
+[MultiCompartment](https://github.com/max-leuthaeuser/SCROLL/blob/master/core/src/main/scala/scroll/package.scala),
+[DispatchQuery](https://github.com/max-leuthaeuser/SCROLL/blob/master/core/src/main/scala/scroll/package.scala),
+[Many](https://github.com/max-leuthaeuser/SCROLL/blob/master/core/src/main/scala/scroll/package.scala), and the
+multi-dispatch convenience helper `sequenceResults`.
+
 ## [internal](https://github.com/max-leuthaeuser/SCROLL/tree/master/core/src/main/scala/scroll/internal) ##
 
-This package most notable provides the [Compartment](https://github.com/max-leuthaeuser/SCROLL/blob/master/core/src/main/scala/scroll/internal/compartment/impl/Compartment.scala) trait for implementing an objectified collaboration with a limited number of participating roles and a fixed scope.
+This package contains the implementation internals behind the public `scroll` facade. It still most notably provides the
+[Compartment](https://github.com/max-leuthaeuser/SCROLL/blob/master/core/src/main/scala/scroll/internal/compartment/impl/Compartment.scala)
+trait and the runtime services that back the DSL.
 
 ### [internal.ecore](https://github.com/max-leuthaeuser/SCROLL/tree/master/core/src/main/scala/scroll/internal/ecore) ###
 

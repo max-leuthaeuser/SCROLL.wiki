@@ -8,11 +8,20 @@ This site collects some typical problems and pitfalls users of *SCROLL* might en
 
 ### *SCROLL* is never executing my role methods but simply jumps over them! ###
 
-The return type of role method calls is always ```Either[SCROLLError, E]``` where ```E``` is the return type of your role method. Understand how the [Either](http://www.scala-lang.org/api/current/scala/util/Either.html) type works.
+For a regular `Compartment`, dynamic role method calls return `Either[SCROLLError, E]` where `E` is the return type of
+your role method.
+
+For `MultiCompartment`, calls return `Either[SCROLLError, Seq[Either[SCROLLError, E]]]`. The public
+`scroll.MultiDispatchResult` alias and `sequenceResults` helper can be used to flatten successful results.
+
+If you assign a role call directly to an expected value type, *SCROLL* also offers implicit unwrapping. In that case,
+typed `SCROLLError`s are rethrown on failure instead of being returned as `Left(...)`.
 
 You may want to check the return value explicitly:
 
 ```scala
+import scroll.Compartment
+
 val core = new Core()
 
 new Compartment {
